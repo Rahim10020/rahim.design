@@ -64,7 +64,7 @@ export default function ProjectsPage() {
             </div>
           </div>
 
-          {/* Masonry Grid */}
+          {/* Grille : lecture de gauche à droite, dans l'ordre du champ `order` */}
           <p role="status" aria-live="polite" className="sr-only">
             {filteredProjects.length > 0
               ? t.resultsCount.replace(
@@ -88,7 +88,7 @@ export default function ProjectsPage() {
           ) : (
             <FilterReveal
               filterKey={activeFilter}
-              className="columns-1 md:columns-2 gap-6 mx-auto max-w-4xl"
+              className="grid grid-cols-1 md:grid-cols-2 gap-x-6 mx-auto max-w-4xl"
             >
               {filteredProjects.map((project) => (
                 <AllProjectCard

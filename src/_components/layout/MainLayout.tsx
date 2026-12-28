@@ -5,6 +5,7 @@ import Footer from "./Footer";
 import SEO from "../SEO";
 import { applyDetectedLocale } from "../../lib/locale";
 import { LocaleContext } from "../../lib/i18n";
+import { getUi } from "../../locales/ui";
 import { isPrerender } from "../../lib/prerender";
 import { initVitals } from "../../lib/vitals";
 
@@ -45,7 +46,7 @@ export default function MainLayout() {
         {!prerender && painted && <PageTransition />}
       </Suspense>
       <a href="#main" className="skip-link">
-        Aller au contenu
+        {getUi(locale).common.skipToContent}
       </a>
       <div className="flex min-h-screen flex-col">
         <SEO />

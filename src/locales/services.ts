@@ -54,6 +54,7 @@ const servicesFr = {
     "Correction des problèmes d'interface",
   ],
   togetherTitle: "Et concrètement, travailler ensemble ça ressemble à quoi ?",
+  videoLabel: "Démo vidéo du projet",
   practiceTitle: "Tu veux voir à quoi ça ressemble en pratique ?",
   practiceSub:
     "Voici quelques projets où j'ai eu l'occasion de transformer une idée, un problème ou une interface en quelque chose de concret.",
@@ -99,8 +100,8 @@ const servicesEn = {
   designTitle: "Do you have an idea ?",
   designSub: "I can design the experience.",
   designDesc:
-    "We start from your idea, even when it is still just a sketch in your head. I transform your needs into a clear experience: structure, route, wireframes, interface and prototype.",
-  whatICanDo: "What i can do",
+    "We start from your idea, even when it is still just a sketch in your head. I transform your needs into a clear experience: structure, user flow, wireframes, interface and prototype.",
+  whatICanDo: "What I can do",
   designItems: [
     "UX research & product thinking",
     "User flows",
@@ -113,11 +114,11 @@ const servicesEn = {
   buildTitle: "Already have the design ?",
   buildSub: "I can build the product.",
   buildDesc:
-    "We start from your idea, even when it is still just a sketch in your head. I transform your needs into a clear experience: structure, route, wireframes, interface and prototype.",
+    "We start from your existing design to build a faithful, fast and clean interface. I turn your mockups into a real product.",
   buildItems: [
-    "Integration of models",
+    "Integration of mockups",
     "Frontend development",
-    "Responsive interfaces Wireframes",
+    "Responsive interfaces",
     "Interactions & animations",
     "Reusable components",
     "Performance optimization",
@@ -137,17 +138,18 @@ const servicesEn = {
   improveItems: [
     "UX/UI Audit",
     "Interface redesign",
-    "Simplification of routes",
+    "Simpler user flows",
     "Visual improvements",
     "Frontend optimization",
-    "Fixed interface issues",
+    "Fixing interface issues",
   ],
   togetherTitle: "And concretely, what does working together look like ?",
+  videoLabel: "Demo video of the project",
   practiceTitle: "Want to see what it looks like in practice?",
   practiceSub:
     "Here are some projects where I had the opportunity to transform an idea, a problem or an interface into something concrete.",
   seeAll: "See all projects",
-  faqTitle: "Frequently Asked Question",
+  faqTitle: "Frequently Asked Questions",
   faq: [
     {
       question: "I only have one idea. Is this enough to start with?",
@@ -156,7 +158,7 @@ const servicesEn = {
     },
     {
       question:
-        "I already have the models. Can you just take care of development?",
+        "I already have the mockups. Can you just take care of development?",
       answer:
         "Yes. If your design is already ready, I can focus on integrating and developing it.",
     },

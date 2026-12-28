@@ -65,8 +65,8 @@ export default function ServicesPage() {
         whatICanDo={t.whatICanDo}
         descriptions={[t.designDesc]}
         items={t.designItems}
-        videoSrc="/images/projects/twocoderz/twocoderz.webm"
-        videoLabel="Démo vidéo du projet Twocoderz"
+        videoSrc="/images/projects/focusly/focusly.webm"
+        videoLabel={`${t.videoLabel} Focusly`}
       />
       {/* Third section */}
       <ServiceDetailBlock
@@ -77,7 +77,7 @@ export default function ServicesPage() {
         descriptions={[t.buildDesc]}
         items={t.buildItems}
         videoSrc="/images/projects/rahimdev.me/rahimdev.webm"
-        videoLabel="Démo vidéo du projet Rahimdev.me"
+        videoLabel={`${t.videoLabel} rahimdev.me`}
       />
       {/* Fourth section */}
       <ServiceDetailBlock
@@ -88,7 +88,7 @@ export default function ServicesPage() {
         descriptions={[t.visibleDescA, t.visibleDescB]}
         items={t.visibleItems}
         videoSrc="/images/projects/pixelpulse/pixelpulse.webm"
-        videoLabel="Démo vidéo du projet pixelpulse"
+        videoLabel={`${t.videoLabel} PixelPulse`}
       />
       {/* Fith section */}
       <ServiceDetailBlock
