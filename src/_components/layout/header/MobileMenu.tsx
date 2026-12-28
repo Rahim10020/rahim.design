@@ -14,6 +14,8 @@ type MobileMenuProps = {
   itemsRef: RefObject<HTMLDivElement | null>;
   bottomCloseRef: RefObject<HTMLButtonElement | null>;
   onClose: () => void;
+  menuLabel: string;
+  closeLabel: string;
 };
 
 export default function MobileMenu({
@@ -26,6 +28,8 @@ export default function MobileMenu({
   itemsRef,
   bottomCloseRef,
   onClose,
+  menuLabel,
+  closeLabel,
 }: MobileMenuProps) {
   return (
     <div
@@ -33,7 +37,7 @@ export default function MobileMenu({
       id="mobile-menu"
       role="dialog"
       aria-modal="true"
-      aria-label="Menu principal"
+      aria-label={menuLabel}
       aria-hidden={!mobileMenuOpen}
       inert={!mobileMenuOpen}
       className="lg:hidden fixed left-0 top-16 z-40 flex h-[calc(100vh-5rem)] w-full flex-col bg-primary-alt"
@@ -105,7 +109,7 @@ export default function MobileMenu({
       <button
         ref={bottomCloseRef}
         onClick={onClose}
-        aria-label="Fermer le menu"
+        aria-label={closeLabel}
         className="mb-32 flex justify-center text-background"
       >
         <CloseIcon size={32} />

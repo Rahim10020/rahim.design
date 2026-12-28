@@ -82,15 +82,16 @@ export default function Header() {
           onToggleNav={() => setNavOpen((v) => !v)}
           openDropdown={openDropdown}
           onDropdownChange={setOpenDropdown}
-          hideLabel="Masquer la navigation"
-          showLabel="Afficher la navigation"
+          hideLabel={t.nav.hideNav}
+          showLabel={t.nav.showNav}
+          submenuLabel={t.nav.submenu}
         />
 
         <button
           ref={burgerRef}
           className="lg:hidden p-2 text-foreground"
           onClick={() => setMobileMenuOpen((v) => !v)}
-          aria-label={mobileMenuOpen ? "Fermer le menu" : "Ouvrir le menu"}
+          aria-label={mobileMenuOpen ? t.nav.closeMenu : t.nav.openMenu}
           aria-expanded={mobileMenuOpen}
           aria-controls="mobile-menu"
         >
@@ -112,6 +113,8 @@ export default function Header() {
         itemsRef={itemsRef}
         bottomCloseRef={bottomCloseRef}
         onClose={() => setMobileMenuOpen(false)}
+        menuLabel={t.nav.mainMenu}
+        closeLabel={t.nav.closeMenu}
       />
     </header>
   );

@@ -1,6 +1,6 @@
 ---
 title: "twocoderz.team"
-order: 1
+order: 7
 category: "Web"
 description: "Le site officiel de twocoderz, un studio de deux personnes qui aide les entreprises à construire une présence digitale claire et moderne."
 tags: ["Web", "Agence", "Design", "React"]
@@ -9,14 +9,18 @@ role: "Design & Développement"
 platform: "Web"
 year: "2026"
 link: "https://twocoderz-team.vercel.app"
-imageSrc: "/images/projects/twocoderz/twocoderz.webm"
+imageSrc: "/images/projects/twocoderz/accueil-2026-12.webp"
 ---
 
 | RÔLE                   | PLATEFORME | ANNÉE |
 | ---------------------- | ---------- | ----- |
 | Design & Développement | Web        | 2026  |
 
-![Vidéo démo de twocoderz.team](/images/projects/twocoderz/twocoderz.webm)
+<div class="media-grid cols-3">
+  <img class="grid-cell" src="/images/projects/twocoderz/accueil-2026-12.webp" alt="Accueil de twocoderz.team sur mobile" loading="lazy" />
+  <img class="grid-cell" src="/images/projects/twocoderz/projets-2026-12.webp" alt="Page Projets de twocoderz.team sur mobile" loading="lazy" />
+  <img class="grid-cell" src="/images/projects/twocoderz/services-2026-12.webp" alt="Page Services de twocoderz.team sur mobile" loading="lazy" />
+</div>
 
 ## Le contexte
 
@@ -28,37 +32,32 @@ En tant que studio de deux personnes, il nous fallait un endroit pour exister en
 
 **Le défi : ressembler à un studio, pas à un projet secondaire.**
 
-Un site web est souvent la première impression d'une agence. Le défi était de concevoir et de construire une expérience assez soignée pour rivaliser avec des studios plus grands, tout en restant honnête sur ce que nous sommes — une petite équipe concentrée, qui livre du travail réel pour de vrais clients.
+Un site web est souvent la première impression d'une agence. Le défi était de concevoir et de construire une expérience assez soignée pour rivaliser avec des studios plus grands, tout en restant honnête sur ce que nous sommes — une petite équipe concentrée, qui conçoit et développe ses propres projets.
 
 ## L'approche
 
 **Alors, comment résoudre ça ?**
 
-Plutôt que d'essayer de ressembler à tout le monde, le site assume ce qui fait la force d'un studio de deux personnes : la clarté, la franchise et le soin du détail. Chaque section répond à une seule question qu'un visiteur peut se poser — qui sommes-nous, que proposons-nous, que disent nos clients, comment nous contacter — avec une typographie affirmée, des animations fluides et une mise en page qui semble intentionnelle dès le premier scroll.
+Plutôt que d'essayer de ressembler à tout le monde, le site assume ce qui fait la force d'un studio de deux personnes : la clarté, la franchise et le soin du détail. Chaque section répond à une seule question qu'un visiteur peut se poser — qui sommes-nous, que proposons-nous, qu'avons-nous déjà construit, comment nous contacter — avec une typographie affirmée, des animations fluides et une mise en page qui semble intentionnelle dès le premier scroll.
 
 ## UX
 
 **Avant de penser aux pixels, pensons au parcours.**
 
 <div class="media-grid cols-2">
-  <img class="grid-cell" src="/images/projects/twocoderz/home-mobile.webp" alt="twocoderz.team home on mobile" loading="lazy" />
-  <img class="grid-cell" src="/images/projects/twocoderz/menu-mobile.webp" alt="twocoderz.team menu on mobile" loading="lazy" />
+  <img class="grid-cell" src="/images/projects/twocoderz/accueil-2026-12.webp" alt="Accueil de twocoderz.team sur mobile" loading="lazy" />
+  <img class="grid-cell" src="/images/projects/twocoderz/a-propos-2026-12.webp" alt="Page À propos de twocoderz.team sur mobile" loading="lazy" />
 </div>
 
-Le parcours est court et concentré : arriver sur une promesse claire, comprendre les services en quelques secondes, voir la preuve à travers les témoignages clients, puis nous contacter. Pas de bruit, pas de remplissage — seulement l'essentiel qui aide un client potentiel à décider s'il veut entamer la conversation.
-
-<div class="media-grid cols-2">
-  <img class="grid-cell" src="/images/projects/twocoderz/about-mobile.webp" alt="twocoderz.team about on mobile" loading="lazy" />
-  <img class="grid-cell" src="/images/projects/twocoderz/process-mobile.webp" alt="twocoderz.team process on mobile" loading="lazy" />
-</div>
+Le parcours est court et concentré : arriver sur une promesse claire, comprendre les services en quelques secondes, voir nos projets, puis nous contacter. Pas de bruit, pas de remplissage — seulement l'essentiel qui aide un client potentiel à décider s'il veut entamer la conversation.
 
 ## Design d'interface
 
 **Une fois la route tracée, on pouvait enfin parler de l'interface.**
 
 <div class="media-grid cols-2">
-  <img class="grid-cell" src="/images/projects/twocoderz/services-mobile.webp" alt="twocoderz.team services on mobile" loading="lazy" />
-  <img class="grid-cell" src="/images/projects/twocoderz/contact-mobile.webp" alt="twocoderz.team contact on mobile" loading="lazy" />
+  <img class="grid-cell" src="/images/projects/twocoderz/services-2026-12.webp" alt="Page Services de twocoderz.team sur mobile" loading="lazy" />
+  <img class="grid-cell" src="/images/projects/twocoderz/contact-2026-12.webp" alt="Page Contact de twocoderz.team sur mobile" loading="lazy" />
 </div>
 
 L'interface est affirmée et moderne, avec une typographie forte, des espacements généreux et des animations subtiles qui donnent au site un vrai rythme sans distraire du contenu. Elle s'adapte proprement du desktop à la tablette et au mobile.
@@ -69,11 +68,6 @@ Quelques choix qui ont changé l'expérience.
 
 - **Des animations avec retenue.** Les animations servent à guider l'attention et à donner de la personnalité, jamais à impressionner pour impressionner.
 - **Un positionnement honnête.** Plutôt que de prétendre être une grande agence, le site assume les forces d'un petit studio : la proximité, la concentration et le soin.
-
-<div class="media-grid cols-2">
-  <img class="grid-cell" src="/images/projects/twocoderz/about-mobile.webp" alt="twocoderz.team about on mobile" loading="lazy" />
-  <img class="grid-cell" src="/images/projects/twocoderz/process-mobile.webp" alt="twocoderz.team process on mobile" loading="lazy" />
-</div>
 
 ## Développement
 
@@ -89,13 +83,10 @@ Le site est en ligne à l'adresse : [twocoderz-team.vercel.app](https://twocoder
 
 **Et au final, voilà ce que ça donne.**
 
-![Vidéo démo de twocoderz.team](/images/projects/twocoderz/twocoderz.webm)
-
-<div class="media-grid cols-4">
-  <img class="grid-cell" src="/images/projects/twocoderz/about-mobile.webp" alt="twocoderz.team about on mobile" loading="lazy" />
-  <img class="grid-cell" src="/images/projects/twocoderz/process-mobile.webp" alt="twocoderz.team process on mobile" loading="lazy" />
-    <img class="grid-cell" src="/images/projects/twocoderz/home-mobile.webp" alt="twocoderz.team home on mobile" loading="lazy" />
-  <img class="grid-cell" src="/images/projects/twocoderz/menu-mobile.webp" alt="twocoderz.team menu on mobile" loading="lazy" />
+<div class="media-grid cols-3">
+  <img class="grid-cell" src="/images/projects/twocoderz/projets-2026-12.webp" alt="Page Projets de twocoderz.team sur mobile" loading="lazy" />
+  <img class="grid-cell" src="/images/projects/twocoderz/processus-2026-12.webp" alt="Page Processus de twocoderz.team sur mobile" loading="lazy" />
+  <img class="grid-cell" src="/images/projects/twocoderz/contact-2026-12.webp" alt="Page Contact de twocoderz.team sur mobile" loading="lazy" />
 </div>
 
 Un site de studio qui assume son rôle : moderne, concentré, et conçu pour transformer les visiteurs en conversations. C'est aujourd'hui la porte d'entrée de twocoderz — et le premier projet que nous sommes fiers de montrer à nos clients potentiels.

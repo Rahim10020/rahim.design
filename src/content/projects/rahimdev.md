@@ -1,6 +1,6 @@
 ---
 title: "rahimdev.me"
-order: 2
+order: 10
 category: "Web"
 description: "My first personal portfolio — the site that marked the beginning of my journey as a developer."
 tags: ["Web", "Portfolio", "Personal", "Next.js"]
@@ -8,7 +8,6 @@ imageHeight: "h-120"
 role: "Design & Development"
 platform: "Web"
 year: "2025"
-link: "https://rahim-ali-dev.vercel.app/"
 imageSrc: "/images/projects/rahimdev.me/rahimdev.webm"
 ---
 
@@ -75,7 +74,7 @@ The site was built as a modern Next.js application with a clean component struct
 
 The project is open source and available on GitHub: [github.com/Rahim10020/rahimdev.me](https://github.com/Rahim10020/rahimdev.me)
 
-The live website is available at: [rahim-ali-dev.vercel.app](https://rahim-ali-dev.vercel.app/)
+The website is no longer online: its old address now redirects to this portfolio.
 
 ## The result
 

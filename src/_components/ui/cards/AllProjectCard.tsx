@@ -28,7 +28,7 @@ export default function AllProjectCard({
       href={href}
       onMouseEnter={prefetchMarkdown}
       onFocus={prefetchMarkdown}
-      className={`group relative block w-full mb-6 break-inside-avoid overflow-hidden bg-background ${className}`}
+      className={`group relative block w-full mb-6 overflow-hidden bg-background ${className}`}
     >
       {/* Image — hauteur fixe identique au placeholder, le média s'adapte */}
       <ProjectMediaFrame className={imageHeight}>

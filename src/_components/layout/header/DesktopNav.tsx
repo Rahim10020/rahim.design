@@ -14,6 +14,7 @@ type DesktopNavProps = {
   onDropdownChange: (label: string | null) => void;
   hideLabel: string;
   showLabel: string;
+  submenuLabel: string;
 };
 
 export default function DesktopNav({
@@ -27,6 +28,7 @@ export default function DesktopNav({
   onDropdownChange,
   hideLabel,
   showLabel,
+  submenuLabel,
 }: DesktopNavProps) {
   return (
     <div
@@ -87,7 +89,7 @@ export default function DesktopNav({
                     </LiquidHoverLink>
 
                     <nav
-                      aria-label={`Sous-menu ${link.label}`}
+                      aria-label={`${submenuLabel} ${link.label}`}
                       className={`absolute left-0 top-full z-50 mt-1 w-full border-2 border-foreground bg-background ${
                         dropdownOpen ? "block" : "hidden"
                       }`}

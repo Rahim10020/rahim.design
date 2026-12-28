@@ -35,7 +35,8 @@ const STATIC_ROUTES = ["/", "/about", "/services", "/contact", "/projects", "/le
 function slugsIn(dir) {
   try {
     return readdirSync(join(root, dir))
-      .filter((f) => f.endsWith(".md"))
+      // <slug>.fr.md est la version française de <slug>.md, pas une page
+      .filter((f) => f.endsWith(".md") && !f.endsWith(".fr.md"))
       .map((f) => f.replace(/\.md$/, ""));
   } catch {
     return [];

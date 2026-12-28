@@ -1,6 +1,6 @@
 ---
 title: "PixelPulse"
-order: 5
+order: 4
 category: "Web"
 description: "A modern blog platform where developers and tech enthusiasts can publish, read and discuss technology content."
 tags: ["Web", "Blog", "Editorial", "Next.js"]
@@ -77,7 +77,7 @@ PixelPulse was built as a modern full-stack web application, designed to be fast
 
 The project is open source and available on GitHub: [github.com/Rahim10020/tech-pulse](https://github.com/Rahim10020/tech-pulse)
 
-The live website is available at: **À compléter**
+The live website is available at: [pixelpulse-blog.vercel.app](https://pixelpulse-blog.vercel.app/)
 
 ## The result
 

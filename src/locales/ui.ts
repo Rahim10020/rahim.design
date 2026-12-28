@@ -18,6 +18,12 @@ export const ui = {
     notes: { fr: "Notes", en: "Notes" },
     contact: { fr: "Contact", en: "Contact" },
     headerMobileTitle: { fr: "Designer/Codeur", en: "Designer/Coder" },
+    hideNav: { fr: "Masquer la navigation", en: "Hide navigation" },
+    showNav: { fr: "Afficher la navigation", en: "Show navigation" },
+    openMenu: { fr: "Ouvrir le menu", en: "Open menu" },
+    closeMenu: { fr: "Fermer le menu", en: "Close menu" },
+    mainMenu: { fr: "Menu principal", en: "Main menu" },
+    submenu: { fr: "Sous-menu", en: "Submenu" },
   },
   hero: {
     headline: {
@@ -140,7 +146,7 @@ export const ui = {
   },
   projectDetail: {
     back: { fr: "Retour aux projets", en: "Back to projects" },
-    recent: { fr: "Projet récent", en: "Recent Project" },
+    recent: { fr: "Projet précédent", en: "Previous Project" },
     next: { fr: "Projet suivant", en: "Next Project" },
     notFound: { fr: "Projet introuvable.", en: "Project not found." },
     readingProgress: { fr: "Progression de lecture", en: "Reading progress" },
@@ -208,6 +214,8 @@ export const ui = {
       en: "Let's talk about your project",
     },
     seeProjects: { fr: "Voir mes projets", en: "See my projects" },
+    skipToContent: { fr: "Aller au contenu", en: "Skip to content" },
+    loading: { fr: "Chargement…", en: "Loading…" },
   },
 } as const;
 
@@ -228,6 +236,12 @@ export function getUi(locale: SupportedLocale) {
       notes: pick(ui.nav.notes),
       contact: pick(ui.nav.contact),
       headerMobileTitle: pick(ui.nav.headerMobileTitle),
+      hideNav: pick(ui.nav.hideNav),
+      showNav: pick(ui.nav.showNav),
+      openMenu: pick(ui.nav.openMenu),
+      closeMenu: pick(ui.nav.closeMenu),
+      mainMenu: pick(ui.nav.mainMenu),
+      submenu: pick(ui.nav.submenu),
     },
     hero: {
       headline: pick(ui.hero.headline),
@@ -322,6 +336,8 @@ export function getUi(locale: SupportedLocale) {
     common: {
       talkProject: pick(ui.common.talkProject),
       seeProjects: pick(ui.common.seeProjects),
+      skipToContent: pick(ui.common.skipToContent),
+      loading: pick(ui.common.loading),
     },
   };
 }
