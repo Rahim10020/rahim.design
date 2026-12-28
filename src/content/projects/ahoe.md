@@ -35,7 +35,7 @@ Some listings are already rented, others are posted twice, and addresses are giv
 
 **So how to solve this?**
 
-The move-in price is at the center of everything. The app adds up the rent, the advance, the deposit and the fees, and that total appears everywhere: in the list, on the listing and while publishing. You can search by move-in budget, not just by rent.
+The move-in price is at the center of everything. The app adds up the advance, the deposit and the fees, and that total appears everywhere: in the list, on the listing and while publishing. You can search by move-in budget, not just by rent.
 
 ## UX
 

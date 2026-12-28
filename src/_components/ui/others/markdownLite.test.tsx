@@ -45,6 +45,13 @@ describe("markdownLite", () => {
     expect(html).toContain('src="/b.webp"');
   });
 
+  it("garde les apostrophes dans la description des images d'une grille", () => {
+    const html = render(
+      '<div class="media-grid cols-2">\n  <img src="/a.webp" alt="Maquette de l\'accueil d\'Ahoe" />\n  <img src="/b.webp" alt="B" />\n</div>\n',
+    );
+    expect(html).toContain("accueil d&#x27;Ahoe");
+  });
+
   it("met le premier média en eager/fetchPriority high (candidat LCP)", () => {
     const html = render(
       "![First](/first.webp)\n\nSome text.\n\n![Second](/second.webp)\n",
