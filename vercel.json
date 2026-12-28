@@ -1,4 +1,7 @@
 {
+  "redirects": [
+    { "source": "/projects/noteApp", "destination": "/projects", "permanent": false }
+  ],
   "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }],
   "headers": [
     {

@@ -1,6 +1,6 @@
 ---
 title: "Murmur"
-order: 4
+order: 3
 category: "Mobile"
 description: "A personal, offline voice-first app that captures your ideas in seconds — and brings them back when they matter."
 tags: ["Mobile", "Voice", "Productivity", "Flutter"]
@@ -16,7 +16,7 @@ imageSrc: "/images/projects/murmur/home.webp"
 | -------------------- | ---------------- | ---- |
 | Design & Development | Mobile (Android) | 2026 |
 
-![Murmur project image — à remplacer](/images/projects/murmur/home.webp)
+![Murmur home screen](/images/projects/murmur/home.webp)
 
 ## The context
 
@@ -41,8 +41,8 @@ Everything revolves around a simple loop: murmur an idea, let it be saved, and l
 **Before we think about pixels, let's think about the journey.**
 
 <div class="media-grid cols-2">
-  <img class="grid-cell" src="/images/projects/murmur/rediscovery.webp" alt="onboarding 1" loading="lazy" />
-  <img class="grid-cell" src="/images/projects/murmur/settings-light.webp" alt="onboarind 2" loading="lazy" />
+  <img class="grid-cell" src="/images/projects/murmur/rediscovery.webp" alt="Murmur: rediscovering older ideas" loading="lazy" />
+  <img class="grid-cell" src="/images/projects/murmur/settings-light.webp" alt="Murmur settings, light theme" loading="lazy" />
 </div>
 
 The journey is deliberately short: open the app, tap the main action, speak, stop, done. From there, each idea can be listened to, renamed, given a status, or attached to a reminder. Nothing is required before the recording is safe — organization always comes after, never before.
@@ -52,9 +52,9 @@ The journey is deliberately short: open the app, tap the main action, speak, sto
 **Once the route was clear, we could finally talk about the interface.**
 
 <div class="media-grid cols-3">
-  <img class="grid-cell" src="/images/projects/murmur/settings.webp" alt="settings screen" loading="lazy" />
-  <img class="grid-cell" src="/images/projects/murmur/home.webp" alt="home screen" loading="lazy" />
-  <img class="grid-cell" src="/images/projects/murmur/rediscovery.webp" alt="onboarind 2" loading="lazy" />
+  <img class="grid-cell" src="/images/projects/murmur/settings.webp" alt="Murmur settings, dark theme" loading="lazy" />
+  <img class="grid-cell" src="/images/projects/murmur/home.webp" alt="Murmur home screen" loading="lazy" />
+  <img class="grid-cell" src="/images/projects/murmur/rediscovery.webp" alt="Murmur: rediscovering older ideas" loading="lazy" />
 </div>
 
 The interface is calm and minimal, focused on one thing at a time. The recording state is always obvious — you never wonder whether your voice is being captured. System, light and dark themes are all supported, and the app is available in both French and English.
@@ -73,9 +73,9 @@ Some decisions that changed the experience.
 **The design was ready. Now it had to be brought to life.**
 
 <div class="media-grid cols-3">
-  <img class="grid-cell" src="/images/projects/murmur/onboarding-1.webp" alt="onboarding 1" loading="lazy" />
-  <img class="grid-cell" src="/images/projects/murmur/onboarding-2.webp" alt="onboarind 2" loading="lazy" />
-  <img class="grid-cell" src="/images/projects/murmur/onboarding-3.webp" alt="onboarind 3" loading="lazy" />
+  <img class="grid-cell" src="/images/projects/murmur/onboarding-1.webp" alt="Murmur first introduction screen" loading="lazy" />
+  <img class="grid-cell" src="/images/projects/murmur/onboarding-2.webp" alt="Murmur second introduction screen" loading="lazy" />
+  <img class="grid-cell" src="/images/projects/murmur/onboarding-3.webp" alt="Murmur third introduction screen" loading="lazy" />
 </div>
 
 Murmur was built as a personal, offline-first application for Android, with data safety treated as a first-class concern. Audio is written to a private directory before any metadata is stored, reminders are reconciled with the system at startup, and the app includes a complete export and restore system so ideas can survive a lost or reinstalled phone.
@@ -88,7 +88,7 @@ The landing page is available at: [murmur-landing-three.vercel.app](https://murm
 
 **And finally, it looks like this.**
 
-![Murmur project image — à remplacer](/images/projects/murmur/home.webp)
+![Murmur home screen](/images/projects/murmur/home.webp)
 
 A quiet, dependable tool that does one thing well: keep your ideas safe until you're ready to come back to them.
 

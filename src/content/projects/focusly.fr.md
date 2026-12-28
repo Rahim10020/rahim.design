@@ -1,6 +1,6 @@
 ---
 title: "Focusly"
-order: 3
+order: 2
 category: "Web"
 description: "Un espace de productivité moderne qui réunit gestion de tâches, sessions Pomodoro et insights au même endroit."
 tags: ["Web", "Productivité", "Design", "Next.js"]
