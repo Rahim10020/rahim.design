@@ -35,7 +35,7 @@ Des annonces sont déjà louées, d'autres sont publiées deux fois, et les adre
 
 **Alors, comment résoudre ça ?**
 
-Le prix d'entrée est au centre de tout. Le loyer, l'avance, la caution et les frais sont additionnés par l'application, et ce total apparaît partout : dans la liste, sur la fiche et pendant la publication. On peut donc chercher par budget d'entrée, pas seulement par loyer.
+Le prix d'entrée est au centre de tout. L'avance, la caution et les frais sont additionnés par l'application, et ce total apparaît partout : dans la liste, sur la fiche et pendant la publication. On peut donc chercher par budget d'entrée, pas seulement par loyer.
 
 ## UX
 

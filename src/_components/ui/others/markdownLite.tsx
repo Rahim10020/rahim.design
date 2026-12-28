@@ -190,7 +190,8 @@ function renderInline(
 
 const SOLE_IMAGE_RE = /^!\[([^\]]*)\]\(\s*([^)\s]+)\s*\)\s*$/;
 const IMG_TAG_RE = /<img[^>]+src=["']([^"']+)["'][^>]*>/gi;
-const IMG_ATTRS_RE = /src=["']([^"']+)["']|alt=["']([^"']*)["']/gi;
+// The closing quote must match the opening one: French alts contain apostrophes.
+const IMG_ATTRS_RE = /src=(["'])[^"']+\1|alt=(["'])(?:(?!\2).)*\2/gi;
 
 function parseGridCells(html: string): { src: string; alt: string }[] {
   const cells: { src: string; alt: string }[] = [];
